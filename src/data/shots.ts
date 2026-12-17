@@ -19,6 +19,5 @@ export const SHOTS = new Set<string>([
   "smart-trading",
   "strategy-backtest",
   "streamverse",
-  "typezap",
   "zeev",
 ]);

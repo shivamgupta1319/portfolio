@@ -58,31 +58,6 @@ export const curated: Record<string, CuratedQuest> = {
     synthesize: true,
     language: "TypeScript",
   },
-  "lacs-v2": {
-    title: "LACS / X-FACE",
-    summary:
-      "Disaster-response comms platform: WebRTC, on-device ASR/TTS, offline-first edge↔cloud sync.",
-    description:
-      "A deployed disaster-response communication platform for front-line teams: multimodal voice / video / text over Mediasoup WebRTC, FFmpeg recording and playback so past incidents can be reviewed, on-device ASR/TTS and NLP, push-button SOS, and GIS mapping with live GPS positions. Offline-first by construction — each field node runs its own PostgreSQL and SFU with bidirectional edge↔cloud sync on reconnect — plus a cross-platform Expo client and Ansible-driven one-touch provisioning of mini-PC field hardware.",
-    highlights: [
-      "40+ concurrent users per node across 25–30 deployed field systems",
-      "Zero-internet operation: local Postgres + SFU per node, bidirectional sync on reconnect",
-      "Showcased at ATR Open House 2025, Kyoto",
-    ],
-    liveUrl: "https://dr.alwacs.com",
-    liveLabel: "dr.alwacs.com",
-    credit: "Team · ATR / Wisflux",
-    tags: ["Mediasoup / WebRTC", "FFmpeg Recording", "On-device ASR / TTS", "NestJS", "Edge↔Cloud Postgres Sync", "Expo", "GIS / GPS", "Ansible", "Docker / systemd"],
-    category: ["realtime", "product"],
-    rank: "S",
-    featured: true,
-    order: 3,
-    year: 2025,
-    status: "live",
-    synthesize: true,
-    isPrivate: true,
-    language: "TypeScript",
-  },
   "AI-ROUTER": {
     title: "AI Router",
     summary:
@@ -337,26 +312,6 @@ export const curated: Record<string, CuratedQuest> = {
     year: 2026,
     status: "active",
   },
-  typezap: {
-    title: "Typezap (Emmple)",
-    summary:
-      "Live ed-tech platform blending touch-typing with school subjects — 2,000+ students.",
-    description:
-      "A live ed-tech learning platform (~2 years in production) that blends touch-typing with core subjects through a Read → Answer → Type loop grounded in the neuroscience of learning. Grade-specific content with quizzes that unlock lessons, leaderboards and friend challenges, achievement certificates, and multi-channel delivery over WhatsApp, email and web.",
-    highlights: ["2,000+ students across web and WhatsApp", "~2 years in production"],
-    liveUrl: "https://emmple.com",
-    liveLabel: "emmple.com",
-    credit: "Team · Wisflux",
-    tags: ["Ed-Tech SaaS", "Gamified Learning", "Touch Typing", "Quizzes & Certificates", "Leaderboards", "WhatsApp"],
-    category: ["product"],
-    rank: "A",
-    featured: true,
-    order: 22,
-    year: 2024,
-    status: "live",
-    synthesize: true,
-    isPrivate: true,
-  },
 
   // ── side quests ──────────────────────────────────────────────────
   "delivery-os": {
@@ -537,43 +492,6 @@ export const curated: Record<string, CuratedQuest> = {
     rank: "B",
     year: 2025,
     status: "archived",
-    synthesize: true,
-    isPrivate: true,
-    language: "TypeScript",
-  },
-  "lacs-fleet": {
-    title: "LACS Fleet",
-    summary:
-      "Inventory-as-code + Ansible control plane for the LACS mini-PC fleet — replaces 5 repos and 2 runbooks.",
-    description:
-      "One repo to deploy and operate the LACS field fleet of mini-PCs: inventory-as-code with a validator, an Ansible control plane with playbooks for provisioning and updates over VPN, offline validate/test targets, and a dependency-free Fleet Control web GUI. Consolidates what used to be five repos, a multi-gigabyte off-repo artifact pile and two disagreeing runbooks into a single authoritative deployment procedure.",
-    highlights: [
-      "Inventory-as-code (fleet.yml) + validator, Ansible playbooks over VPN",
-      "Replaced 5 repos and 2 runbooks with one procedure",
-    ],
-    credit: "Team \u00b7 ATR / Wisflux",
-    tags: ["Ansible", "Python", "YAML Inventory", "Fleet Ops", "systemd", "Make"],
-    category: ["tools"],
-    rank: "B",
-    year: 2026,
-    status: "active",
-    synthesize: true,
-    isPrivate: true,
-    language: "Python",
-  },
-  "x-face-app": {
-    title: "X-FACE Mobile",
-    summary:
-      "Expo/React Native client for LACS: server selection, permission flow, native SOS alerts and ringtones.",
-    description:
-      "The cross-platform (iOS/Android) mobile client for the LACS / X-FACE disaster-response platform. Loads the bundled web app in a WebView against a selectable Cloud, Local or Custom server instance, manages camera, microphone, location, media and notification permissions, plays native ringtones and SOS alerts, and persists configuration with AsyncStorage.",
-    highlights: ["Cloud / Local / Custom server instance selection", "Native alerts, SOS sounds and permission management"],
-    credit: "Team \u00b7 ATR / Wisflux",
-    tags: ["Expo", "React Native", "WebView", "iOS / Android", "AsyncStorage"],
-    category: ["realtime", "product"],
-    rank: "B",
-    year: 2026,
-    status: "live",
     synthesize: true,
     isPrivate: true,
     language: "TypeScript",
@@ -776,7 +694,6 @@ export const EXCLUDED = new Set<string>([
   "youtube-auto-stream",
   // removed from the catalogue on request (2026-09-11)
   "AI-observability-engine",
-  "gibp-project",
   "outlook-dashboard",
   "trading-agent",
   "ai-agent",
