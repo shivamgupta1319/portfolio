@@ -44,7 +44,6 @@ const shivam = {
 | **[AI Router](https://ai.pseo.cloud)** · live | OpenAI-compatible gateway over many free-tier providers; health-first routing, serving 5 projects. | TypeScript, Docker |
 | **Repo Intelligence** | Cited `path:line` answers to "explain authentication" over any TS/JS repo; hybrid BM25 + embeddings, citation validator, labelled eval harness. | TypeScript, tree-sitter, transformers.js |
 | **[UACE](https://www.npmjs.com/package/uace-mcp)** · npm | MCP server giving every AI coding assistant one local-first project brain — 18 tools + 2 prompts. | TypeScript, MCP, sqlite-vec |
-| **[LACS / X-FACE](https://dr.alwacs.com)** · team | Deployed disaster-response comms: WebRTC/Mediasoup, on-device ASR/TTS, offline-first edge↔cloud sync on field mini-PCs. | NestJS, Postgres, Expo, Mediasoup |
 | **[Stream Verse](https://npmjs.com/package/streamverse)** · npm | WebRTC SDK for calls, streaming and screen share with automatic P2P→SFU scaling. | TypeScript, Mediasoup, Socket.io |
 | **[Smart Trader](https://github.com/shivamgupta1319/smart-trading)** | NSE algo platform: 28 backtested strategies, live scanner, Telegram alerts. | React, NestJS, Python FastAPI, Postgres |
 

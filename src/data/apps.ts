@@ -39,16 +39,12 @@ const GROUPS: Record<AppGroup, string[]> = {
   ],
   system: [
     "UACE",
-    "lacs-v2",
-    "lacs-fleet",
-    "x-face-app",
     "postgresql-db-sync",
     "drl-trading",
     "web-dev-workflow",
     "echo",
   ],
   project: [
-    "typezap",
     "streamverse",
     "investment",
     "investment-plan",
@@ -95,10 +91,7 @@ const PROBES: Record<string, string> = {
 };
 
 /** Slug overrides where the title doesn't make a good URL. */
-const SLUGS: Record<string, string> = {
-  typezap: "typezap",
-  "lacs-v2": "lacs-x-face",
-};
+const SLUGS: Record<string, string> = {};
 
 /** Flagship products, shown large on the home page. */
 export const FLAGSHIP_IDS = ["programmatic-SEO-engine", "repo-intelligence", "catch-trades"];
